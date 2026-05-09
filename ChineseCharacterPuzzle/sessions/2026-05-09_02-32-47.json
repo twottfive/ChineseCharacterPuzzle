@@ -1,0 +1,77 @@
+{
+    "current_session": "2026-05-09_02-32-47",
+    "messages": [
+        {
+            "role": "user",
+            "content": "你好"
+        },
+        {
+            "role": "assistant",
+            "content": "你好呀！来猜个字谜吧：  \n**一加一不是二**（打一字）  \n猜猜看是什么字？"
+        },
+        {
+            "role": "user",
+            "content": "两"
+        },
+        {
+            "role": "assistant",
+            "content": "不对哦，再想想～  \n提示：谜面说“一加一不是二”，那它像什么字呢？想想笔画组合。"
+        },
+        {
+            "role": "user",
+            "content": "十"
+        },
+        {
+            "role": "assistant",
+            "content": "不对哦，再想想～  \n提示：把两个“一”字上下或左右组合，看看能变成什么字？"
+        },
+        {
+            "role": "user",
+            "content": "八"
+        },
+        {
+            "role": "assistant",
+            "content": "不对哦，再想想～  \n提示：两个“一”加上一个竖，是不是很像一个常见的字？"
+        },
+        {
+            "role": "user",
+            "content": "请你告诉我答案"
+        },
+        {
+            "role": "assistant",
+            "content": "好的，谜底是“王”字。  \n因为“一”加“一”再加上中间一个竖，组合起来就是个“王”字，不是简单的“二”。  \n要不要再来一题？"
+        },
+        {
+            "role": "user",
+            "content": "你好"
+        },
+        {
+            "role": "assistant",
+            "content": "你好呀！再来猜个字谜：  \n**半吃半拿**（打一字）  \n猜猜看是什么？"
+        },
+        {
+            "role": "user",
+            "content": "哈"
+        },
+        {
+            "role": "assistant",
+            "content": "太棒了！就是“哈”字！  \n因为“吃”取一半是“口”，“拿”取一半是“合”，组合起来就是“哈”。  \n要不要再来一题？"
+        },
+        {
+            "role": "user",
+            "content": "你好"
+        },
+        {
+            "role": "assistant",
+            "content": "你好呀！再来一个字谜：  \n**半青半紫**（打一字）  \n猜猜看是什么？"
+        },
+        {
+            "role": "user",
+            "content": "你好"
+        },
+        {
+            "role": "assistant",
+            "content": "你好呀！再来猜个字谜：  \n**门里有口**（打一字）  \n猜猜看是什么？"
+        }
+    ]
+}

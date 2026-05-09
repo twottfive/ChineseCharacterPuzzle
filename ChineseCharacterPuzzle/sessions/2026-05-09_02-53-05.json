@@ -1,0 +1,13 @@
+{
+    "current_session": "2026-05-09_02-53-05",
+    "messages": [
+        {
+            "role": "user",
+            "content": "你好"
+        },
+        {
+            "role": "assistant",
+            "content": "你好呀！来猜个字谜吧～\n\n**谜面：一月七日（打一字）**"
+        }
+    ]
+}
